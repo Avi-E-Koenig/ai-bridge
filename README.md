@@ -93,3 +93,7 @@ Verified with planted secrets: a fake key aborts before sending, and a planted `
 ## Extras: driving the ChatGPT web UI
 
 `scripts/` contains helpers for when you want the web app instead of the CLI. `browser.mjs` starts a persistent headed Chromium with a debugging port. `check-login.mjs` reports login state. `chatgpt-send.mjs` sends a prompt and prints the reply. Browser profiles are gitignored. Never commit them, because they hold live login sessions.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
